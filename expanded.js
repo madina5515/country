@@ -16,7 +16,7 @@ themeBtn.addEventListener('click', () => {
     vektor.classList.toggle('dark');
 });//function is active
 function back() {
-    window.location.href = 'index.html';
+   
 }//active
 fetch(`https://restcountries.com/v3.1/name/${countryName}?fullText=true`)
     .then(res => res.json())
